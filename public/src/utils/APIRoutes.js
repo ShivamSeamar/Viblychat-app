@@ -1,6 +1,6 @@
-export const host = process.env.REACT_APP_API_URL || "http://localhost:5500";
+export const host = process.env.REACT_APP_API_URL || "https://viblychat-app.onrender.com" ;
 export const localStorageKey =
-  process.env.REACT_APP_LOCALHOST_KEY || "https://viblychat-app.onrender.com" ;
+  process.env.REACT_APP_LOCALHOST_KEY || "chat-app-current-user" ;
 
 const fallbackAvatarSvg =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><circle cx="40" cy="40" r="40" fill="#9a86f3"/><circle cx="40" cy="31" r="14" fill="#fff"/><path d="M14 74c2-15 12-23 26-23s24 8 26 23" fill="#fff"/></svg>';
