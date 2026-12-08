@@ -1,0 +1,10 @@
+{
+  "name": "vibely-chat-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start:client": "npm --prefix public start",
+    "start:server": "npm --prefix server run dev",
+    "build": "npm --prefix public run build"
+  }
+}
